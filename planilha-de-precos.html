@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Planilha de Preços — Quanto cobrar para sobrar dinheiro no fim da venda?</title>
+<meta name="description" content="Planilha de preços para quem vende produto, faz serviço ou os dois. Preencha seus custos e veja o preço de venda e o lucro em reais. Arquivo Excel (.xlsx) com fórmulas prontas e avisos automáticos.">
+<meta name="keywords" content="planilha de precificacao, como precificar produto, calculo de preco de venda, planilha excel precificacao, margem de lucro, custos fixos variaveis">
+<link rel="canonical" href="https://precoeroteiro.com.br/planilha-de-precos.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Planilha de Preços — Quanto cobrar para sobrar dinheiro no fim da venda?">
+<meta property="og:description" content="Planilha de preços para quem vende produto, faz serviço ou os dois. Preencha seus custos e veja o preço de venda e o lucro em reais.">
+<meta property="og:image" content="https://precoeroteiro.com.br/og-planilha.svg">
+<meta property="og:url" content="https://precoeroteiro.com.br/planilha-de-precos.html">
+<meta property="og:site_name" content="Preço e Roteiro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Planilha de Preços — Quanto cobrar para sobrar dinheiro no fim da venda?">
+<meta name="twitter:description" content="Planilha de preços para quem vende produto, faz serviço ou os dois. Preencha seus custos e veja o preço de venda e o lucro em reais.">
+<meta name="twitter:image" content="https://precoeroteiro.com.br/og-planilha.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Planilha de Preços",
+  "description": "Planilha de preços para quem vende produto, faz serviço ou os dois. Preencha seus custos e veja o preço de venda e o lucro em reais. Arquivo Excel (.xlsx) com fórmulas prontas e avisos automáticos.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Preço e Roteiro"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://precoeroteiro.com.br/planilha-de-precos.html",
+    "priceCurrency": "BRL",
+    "price": "27.00",
+    "availability": "https://schema.org/InStock",
+    "seller": {
+      "@type": "Organization",
+      "name": "Preço e Roteiro"
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "0",
+    "reviewCount": "0",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}
+</script>
+<style>
+:root{--tinta:#1d2420;--papel:#fbf8f1;--verde:#1f6b45;--amarelo:#ffe58a;--vclaro:#d9f0dd;--cinza:#e6e6e2;--linha:#d8d2c2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--papel);color:var(--tinta);font:17px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.rasc{background:#1d2420;color:#fff;text-align:center;font-size:13px;padding:6px 12px}
+.w{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding:40px 0 8px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,8.5vw,50px);line-height:1.08;letter-spacing:-.5px}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:26px;line-height:1.2;margin-bottom:14px}
+.sub{font-size:19px;margin-top:16px}
+section{padding:34px 0;border-bottom:1px solid var(--linha)}
+section:last-of-type{border-bottom:0}
+p+p{margin-top:12px}
+.ficha{margin-top:26px;background:#fff;border:1px solid var(--linha);border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(60,50,20,.10)}
+.ficha h3{padding:12px 16px;font-size:15px;background:var(--cinza)}
+.ficha table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.ficha td{padding:9px 16px;border-top:1px solid #eee9dc}
+.ficha td:last-child{text-align:right;white-space:nowrap}
+.am td:last-child{background:var(--amarelo)}
+.ve td{background:var(--vclaro)}
+.total td{background:var(--verde);color:#fff;font-weight:700;font-size:21px}
+.nota{font-size:14px;color:#5c625e;margin-top:10px}
+ul,ol{padding-left:22px}
+li{margin-bottom:10px}
+.cores{list-style:none;padding:0}
+.cores li{display:flex;gap:12px;align-items:center}
+.q{width:26px;height:26px;border-radius:5px;border:1px solid #0002;flex:none}
+.avisos{list-style:none;padding:0}
+.avisos li{background:#fff;border-left:5px solid #c8641e;padding:10px 14px;font-size:15px;font-family:Consolas,Menlo,monospace}
+.compra{background:#fff;border:2px solid var(--verde);border-radius:12px;padding:26px 20px;text-align:center;margin:34px 0}
+.preco{font-size:28px;font-weight:700;margin:6px 0 16px}
+button{width:100%;max-width:360px;background:var(--verde);color:#fff;border:0;border-radius:8px;padding:17px;font:700 19px "Segoe UI",system-ui,Arial,sans-serif;cursor:pointer}
+details{border-bottom:1px solid var(--linha);padding:12px 0}
+summary{font-weight:700;cursor:pointer}
+details p{margin-top:8px}
+footer{font-size:14px;color:#5c625e;padding:10px 0 40px}
+</style>
+</head>
+<body>
+<div class="rasc">RASCUNHO. Página ainda não publicada.</div>
+<main class="w">
+
+<header>
+<h1>Quanto cobrar para sobrar dinheiro no fim da venda?</h1>
+<p class="sub">Uma planilha de preços para quem vende produto, faz serviço ou os dois. Você preenche os seus custos e ela mostra o preço de venda e o lucro em reais.</p>
+
+<div class="ficha">
+<h3>Exemplo que vem na planilha: caneca personalizada</h3>
+<table>
+<tr class="am"><td>Custo de compra ou fabricação</td><td>R$&nbsp;18,00</td></tr>
+<tr class="am"><td>Embalagem, frete e outros</td><td>R$&nbsp;2,00</td></tr>
+<tr><td>Parte do aluguel, luz e demais custos do mês</td><td>R$&nbsp;8,00</td></tr>
+<tr><td>Impostos (6%)</td><td>R$&nbsp;2,40</td></tr>
+<tr><td>Taxa de cartão (4%)</td><td>R$&nbsp;1,60</td></tr>
+<tr class="ve"><td>Lucro (margem de 20%)</td><td>R$&nbsp;8,00</td></tr>
+<tr class="total"><td>Preço de venda</td><td>R$&nbsp;40,00</td></tr>
+</table>
+</div>
+<p class="nota">Números fictícios, só para aprender. Eles não entram nas suas contas. O seu preço depende do que você preencher.</p>
+</header>
+
+<section>
+<h2>A conta que costuma ficar de fora</h2>
+<p>A caneca custou R$&nbsp;18. Dá vontade de dobrar e pronto. Só que dali ainda saem a embalagem, o imposto, a maquininha e um pedaço do aluguel.</p>
+<p>A planilha põe cada um desses na linha do produto. Você vê para onde vai o dinheiro antes de colocar a etiqueta.</p>
+</section>
+
+<section>
+<h2>O que tem dentro</h2>
+<ul>
+<li><b>Como usar:</b> o passo a passo e o que cada nome quer dizer, em palavra simples.</li>
+<li><b>Custos Fixos:</b> o que você paga todo mês, mesmo sem vender nada. Aluguel, água, energia, internet, salários, o seu salário, contador e outros.</li>
+<li><b>Produto:</b> até 50 produtos, um por linha. Entra custo, embalagem, frete, imposto, cartão, comissão de aplicativo e a margem que você quer.</li>
+<li><b>Serviço:</b> até 50 serviços. Entra as horas gastas, o valor da sua hora, material, deslocamento e os mesmos percentuais.</li>
+</ul>
+<p style="margin-top:14px">No serviço, o exemplo é uma montagem de móvel de 2 horas. Com os números fictícios da planilha, o preço dá R$&nbsp;160,00 e o lucro R$&nbsp;48,00.</p>
+</section>
+
+<section>
+<h2>Você só mexe no amarelo</h2>
+<ul class="cores">
+<li><span class="q" style="background:var(--amarelo)"></span>Amarelo: você preenche.</li>
+<li><span class="q" style="background:var(--vclaro)"></span>Verde: resultado automático.</li>
+<li><span class="q" style="background:var(--cinza)"></span>Cinza: exemplo fictício.</li>
+</ul>
+<p style="margin-top:14px">E quando falta alguma coisa, a coluna Aviso fala. O preço só está completo quando aparece OK. Alguns avisos que estão lá:</p>
+<ul class="avisos" style="margin-top:12px">
+<li>Preencha o custo do produto</li>
+<li>Use só números, sem escrever reais</li>
+<li>SEM CUSTOS FIXOS: o preço pode estar baixo</li>
+<li>ATENÇÃO: impostos, cartão, comissão e margem somam 100% ou mais. Diminua.</li>
+</ul>
+</section>
+
+<section>
+<h2>Antes de comprar, saiba disto</h2>
+<ul>
+<li>O custo fixo é dividido igual: cada produto recebe o mesmo valor, seja barato ou caro. Por isso um item muito baratinho pode sair com preço alto. No serviço, o valor é igual para cada hora.</li>
+<li>Os percentuais de imposto e de cartão são os seus. Confirme com o contador e na maquininha.</li>
+<li>A planilha faz a conta do custo e da margem. Ela não pesquisa o preço da concorrência e não garante venda.</li>
+</ul>
+</section>
+
+<div class="compra">
+<h2>Planilha de Preços</h2>
+<p>Arquivo do Excel (.xlsx)</p>
+<p class="preco" style="color:var(--verde)">R$ 27</p>
+<p style="font-size:13px;color:#c8641e;margin-top:4px">(aprovado pelo Cleiton? não)</p>
+<button type="button" disabled>Quero a planilha</button>
+</div>
+
+<section>
+<h2>Dúvidas</h2>
+<details><summary>Preciso saber fazer fórmula?</summary><p>Não. As fórmulas já estão prontas e protegidas. A proteção não tem senha: se quiser mudar algo, vá em Revisão e Desproteger planilha.</p></details>
+<details><summary>Só faço serviço. Serve?</summary><p>Serve. Na aba de custos fixos, informe 0% na parte dos produtos. Se você só vende produto, informe 100%.</p></details>
+<details><summary>Como digito os valores?</summary><p>Só o número: 1200, e não 1.200 reais.</p></details>
+</section>
+
+<footer>Material digital. A planilha é uma ferramenta de apoio e não substitui o contador.</footer>
+</main>
+</body>
+</html>

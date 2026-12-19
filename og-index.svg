@@ -1,0 +1,58 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbf8f1"/>
+      <stop offset="100%" style="stop-color:#f0ebe0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#104c4a"/>
+      <stop offset="100%" style="stop-color:#1f6b45"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff8a65"/>
+      <stop offset="100%" style="stop-color:#b8472a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="630" fill="none" stroke="#d8d2c2" stroke-width="2"/>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="120" width="8" height="390" fill="url(#accent)" rx="4"/>
+
+  <!-- Title -->
+  <text x="140" y="220" font-family="Georgia, serif" font-size="56" font-weight="bold" fill="#1e2626" letter-spacing="-1">Preço e Roteiro</text>
+  <text x="140" y="290" font-family="Segoe UI, system-ui, sans-serif" font-size="28" fill="#5c625e" letter-spacing="0">Duas ferramentas simples para quem vende e posta</text>
+
+  <!-- Divider -->
+  <line x1="140" y1="320" x2="400" y2="320" stroke="url(#accent)" stroke-width="3"/>
+
+  <!-- Cards preview -->
+  <g transform="translate(140, 350)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="240" height="180" rx="12" fill="white" stroke="#d8d2c2" stroke-width="1.5"/>
+    <rect x="0" y="0" width="240" height="90" rx="12" fill="url(#accent)"/>
+    <text x="120" y="55" font-family="Georgia, serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">Planilha de Preços</text>
+    <text x="120" y="150" font-family="Segoe UI, sans-serif" font-size="14" fill="#5c625e" text-anchor="middle">R$ 27 • Excel .xlsx</text>
+  </g>
+
+  <g transform="translate(420, 350)">
+    <!-- Card 2 -->
+    <rect x="0" y="0" width="240" height="180" rx="12" fill="white" stroke="#d8d2c2" stroke-width="1.5"/>
+    <rect x="0" y="0" width="240" height="90" rx="12" fill="url(#accent2)"/>
+    <text x="120" y="55" font-family="Georgia, serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">30 Roteiros de Reels</text>
+    <text x="120" y="150" font-family="Segoe UI, sans-serif" font-size="14" fill="#5c625e" text-anchor="middle">R$ 37 • PDF 34 páginas</text>
+  </g>
+
+  <!-- Bottom tagline -->
+  <text x="600" y="580" font-family="Segoe UI, sans-serif" font-size="18" fill="#8a8a8a" text-anchor="middle">Projeto separado — sem marca Renovar, sem rosto do Cleiton</text>
+
+  <!-- Small badges -->
+  <g transform="translate(140, 480)">
+    <rect x="0" y="0" width="140" height="36" rx="18" fill="#fff3e0"/>
+    <text x="70" y="24" font-family="Segoe UI, sans-serif" font-size="13" font-weight="bold" fill="#c8641e" text-anchor="middle">Custo Zero</text>
+  </g>
+  <g transform="translate(300, 480)">
+    <rect x="0" y="0" width="140" height="36" rx="18" fill="#d9f0dd"/>
+    <text x="70" y="24" font-family="Segoe UI, sans-serif" font-size="13" font-weight="bold" fill="#1f6b45" text-anchor="middle">Sem Anúncio Pago</text>
+  </g>
+</svg>

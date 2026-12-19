@@ -1,0 +1,44 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbf8f1"/>
+      <stop offset="100%" style="stop-color:#f0ebe0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1f6b45"/>
+      <stop offset="100%" style="stop-color:#104c4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="630" fill="none" stroke="#d8d2c2" stroke-width="2"/>
+
+  <!-- Top accent bar -->
+  <rect x="80" y="80" width="1040" height="6" fill="url(#accent)" rx="3"/>
+
+  <!-- Title -->
+  <text x="600" y="200" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="#1e2626" text-anchor="middle" letter-spacing="-1">Planilha de Preços</text>
+  <text x="600" y="265" font-family="Segoe UI, system-ui, sans-serif" font-size="26" fill="#5c625e" text-anchor="middle">Quanto cobrar para sobrar dinheiro no fim da venda?</text>
+
+  <!-- Divider -->
+  <line x1="500" y1="295" x2="700" y2="295" stroke="url(#accent)" stroke-width="3"/>
+
+  <!-- Subtitle -->
+  <text x="600" y="335" font-family="Segoe UI, sans-serif" font-size="20" fill="#1f6b45" text-anchor="middle" font-weight="600">Arquivo Excel (.xlsx) • Fórmulas prontas • Avisos automáticos</text>
+
+  <!-- Features -->
+  <g transform="translate(200, 380)">
+    <text x="0" y="0" font-family="Segoe UI, sans-serif" font-size="18" fill="#1e2626">✓  Até 50 produtos + 50 serviços</text>
+    <text x="0" y="40" font-family="Segoe UI, sans-serif" font-size="18" fill="#1e2626">✓  Custos fixos rateados por linha</text>
+    <text x="0" y="80" font-family="Segoe UI, sans-serif" font-size="18" fill="#1e2626">✓  Impostos, cartão, comissão, margem</text>
+    <text x="0" y="120" font-family="Segoe UI, sans-serif" font-size="18" fill="#1e2626">✓  Avisos se faltar custo ou somar 100%</text>
+    <text x="0" y="160" font-family="Segoe UI, sans-serif" font-size="18" fill="#1e2626">✓  Fórmulas protegidas (sem senha)</text>
+  </g>
+
+  <!-- Example box -->
+  <rect x="200" y="500" width="800" height="80" rx="12" fill="#d9f0dd" stroke="#1f6b45" stroke-width="2"/>
+  <text x="600" y="535" font-family="Georgia, serif" font-size="22" fill="#104c4a" text-anchor="middle">Exemplo: caneca R$ 18 → preço de venda R$ 40 (com lucro real)</text>
+  <text x="600" y="560" font-family="Segoe UI, sans-serif" font-size="14" fill="#5c625e" text-anchor="middle">Números fictícios para aprender • O seu preço depende do que você preencher</text>
+
+  <!-- Bottom tagline -->
+  <text x="600" y="600" font-family="Segoe UI, sans-serif" font-size="16" fill="#8a8a8a" text-anchor="middle">Projeto Renda 30 Dias — Projeto separado da Renovar Tech</text>
+</svg>

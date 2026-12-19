@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Preço e Roteiro — Ferramentas para quem vende e posta</title>
+<meta name="description" content="Duas ferramentas simples para pequenos negócios: Planilha de Preços (Excel) para saber quanto cobrar e 30 Roteiros de Reels (PDF) para postar hoje com o que está na frente. Sem marca Renovar, sem rosto do Cleiton.">
+<meta name="keywords" content="planilha de precificacao, roteiros de reels, ferramentas para pequenos negocios, como precificar, ideias de reels">
+<link rel="canonical" href="https://precoeroteiro.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Preço e Roteiro — Ferramentas para quem vende e posta">
+<meta property="og:description" content="Planilha de Preços (Excel) + 30 Roteiros de Reels (PDF). Duas ferramentas simples para quem vende e posta. Projeto separado, sem marca Renovar.">
+<meta property="og:image" content="https://precoeroteiro.com.br/og-index.svg">
+<meta property="og:url" content="https://precoeroteiro.com.br/">
+<meta property="og:site_name" content="Preço e Roteiro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Preço e Roteiro — Ferramentas para quem vende e posta">
+<meta name="twitter:description" content="Planilha de Preços (Excel) + 30 Roteiros de Reels (PDF). Duas ferramentas simples para quem vende e posta.">
+<meta name="twitter:image" content="https://precoeroteiro.com.br/og-index.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Preço e Roteiro",
+  "url": "https://precoeroteiro.com.br/",
+  "description": "Ferramentas simples para pequenos negócios: Planilha de Preços e Roteiros de Reels. Projeto separado da Renovar Tech.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Preço e Roteiro"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://precoeroteiro.com.br/?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{--tinta:#1e2626;--papel:#fbf8f1;--petroleo:#104c4a;--coral:#ff8a65;--tijolo:#b8472a;--verde:#1f6b45;--amarelo:#ffe58a;--linha:#d8d2c2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--papel);color:var(--tinta);font:17px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.rasc{background:#1d2420;color:#fff;text-align:center;font-size:13px;padding:6px 12px}
+.w{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 24px;text-align:center}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,8.5vw,50px);line-height:1.08;letter-spacing:-.5px}
+.sub{font-size:20px;margin-top:16px;color:#5c625e}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:40px 0}
+.card{background:#fff;border:1px solid var(--linha);border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(60,50,20,.10);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(60,50,20,.15)}
+.card img{width:100%;height:160px;object-fit:cover;background:#e6e6e2}
+.card-body{padding:24px}
+.card h2{font-family:Georgia,"Times New Roman",serif;font-size:22px;line-height:1.2;margin-bottom:10px}
+.card p{font-size:16px;color:#5c625e;margin-bottom:16px}
+.card ul{padding-left:20px;font-size:15px;color:var(--tinta)}
+.card li{margin-bottom:8px}
+.btn{display:inline-block;width:100%;max-width:360px;background:var(--petroleo);color:#fff;border:0;border-radius:8px;padding:17px;font:700 19px "Segoe UI",system-ui,Arial,sans-serif;cursor:pointer;text-decoration:none;text-align:center}
+.btn.verde{background:var(--verde)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.badge{display:inline-block;background:#fff3e0;color:#c8641e;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.destaque{background:#fff;border-left:4px solid var(--coral);padding:16px 20px;margin:24px 0;font-size:15px}
+footer{font-size:14px;color:#5c625e;padding:24px 0 40px;text-align:center;border-top:1px solid var(--linha);margin-top:40px}
+@media (max-width:480px){.card img{height:140px}}
+</style>
+</head>
+<body>
+<div class="rasc">RASCUNHO. Página ainda não publicada.</div>
+<main class="w">
+
+<header>
+<h1>Preço e Roteiro</h1>
+<p class="sub">Duas ferramentas simples para quem vende e posta.<br>Projeto separado — sem marca Renovar, sem rosto do Cleiton.</p>
+</header>
+
+<div class="destaque">
+<strong>Este é um rascunho interno.</strong> Preços, links de checkout e domínios só entram após aprovação do Cleiton. Nada publicado, nada gasto.
+</div>
+
+<div class="card-grid">
+
+<article class="card">
+<img src="planilha-de-precos.png" alt="Capa da Planilha de Preços">
+<div class="card-body">
+<span class="badge">RASCUNHO</span>
+<h2>Planilha de Preços</h2>
+<p>Para quem vende produto, faz serviço ou os dois. Você preenche os seus custos e ela mostra o preço de venda e o lucro em reais.</p>
+<ul>
+<li>Até 50 produtos + 50 serviços</li>
+<li>Custos fixos rateados por linha</li>
+<li>Impostos, cartão, comissão, margem</li>
+<li>Avisos automáticos se faltar algo</li>
+<li>Arquivo Excel (.xlsx), fórmulas protegidas sem senha</li>
+</ul>
+<p style="margin-top:14px;font-weight:700">Preço sugerido: <span style="color:var(--verde)">R$ 27</span> (aprovado pelo Cleiton? <span style="color:#c8641e">não</span>)</p>
+<a class="btn" href="planilha-de-precos.html" aria-label="Ver página da Planilha de Preços">Ver a planilha</a>
+</div>
+</article>
+
+<article class="card">
+<img src="30-roteiros-de-reels.png" alt="Capa dos 30 Roteiros de Reels">
+<div class="card-body">
+<span class="badge">RASCUNHO</span>
+<h2>30 Roteiros de Reels</h2>
+<p>Para quem atende no balcão, faz a entrega, responde mensagem e ainda precisa postar. PDF com 34 páginas, gancho, falas, tela, chamada final e legenda.</p>
+<ul>
+<li>30 roteiros prontos, sem ordem fixa</li>
+<li>Para lanchonete, barbearia, oficina, loja, autônomo…</li>
+<li>Sem rosto, sem edição, só o celular</li>
+<li>Sugestão de intercalando na semana</li>
+<li>PDF 34 páginas, pronto para baixar</li>
+</ul>
+<p style="margin-top:14px;font-weight:700">Preço sugerido: <span style="color:var(--coral)">R$ 37</span> (aprovado pelo Cleiton? <span style="color:#c8641e">não</span>)</p>
+<a class="btn" href="30-roteiros-de-reels.html" aria-label="Ver página dos 30 Roteiros de Reels">Ver os roteiros</a>
+</div>
+</article>
+
+</div>
+
+<section style="margin-top:40px;padding-top:24px;border-top:1px solid var(--linha)">
+<h2 style="font-family:Georgia,serif;font-size:26px;margin-bottom:16px">O que vem depois (só com OK do Cleiton)</h2>
+<ol style="padding-left:22px;line-height:2">
+<li>Aprovar os dois preços (R$ 27 e R$ 37)</li>
+<li>Definir checkout (Hotmart / Tray / outro) e gerar links reais</li>
+<li>Escolher nomes das páginas e registrar domínios .com.br + .com</li>
+<li>Criar perfis Instagram/TikTok, postar antes de pedir cadastro Shopee</li>
+<li>Trocar <code>noindex, nofollow</code> por indexação, remover badge "RASCUNHO"</li>
+<li>Publicar no GitHub Pages ou Cloudflare Pages (custo zero)</li>
+</ol>
+</section>
+
+<footer>Projeto Renda 30 Dias — Projeto separado da Renovar Tech. Material digital. A planilha é ferramenta de apoio e não substitui o contador.</footer>
+
+</main>
+</body>
+</html>
